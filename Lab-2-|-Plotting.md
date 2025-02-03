@@ -41,3 +41,54 @@ myimage = image.imread("Siena_Obs_3.jpg")
 plt.imshow(myimage)
 ```
 ![image](https://github.com/user-attachments/assets/0e1c3810-1cd8-4e74-811a-49f189b49c44)
+
+## Fitting a Line:
+* used np.polytfit to calculate slope and intercept of my data (was a first power function so that is why polyfit is -> np.polyfit(x, y, 1)
+
+``` Python
+plt.scatter(frequency, voltage)
+plt.xlabel('Frequency (hertz)')
+plt.ylabel('Voltage (volts)')
+
+slope, intercept = np.polyfit(frequency, voltage, 1)
+
+x_fit = np.linspace(np.min(frequency), np.max(frequency), 100)
+y_fit = slope * x_fit + intercept
+
+plt.plot(x_fit, y_fit, color = 'r')
+```
+![image](https://github.com/user-attachments/assets/ecd6c859-a99f-4f64-a5c2-1446fa16318e)
+
+## Histograms:
+* used vertical lines to mark the mean (red line) and +/- 1 std (black dashed lines)
+
+``` Python
+gauss_values = np.random.normal(size=1000)
+plt.hist(gauss_values)
+gauss_mean = np.mean(gauss_values)
+gauss_std = np.std(gauss_values)
+
+plt.axvline(gauss_mean, color = 'red')
+
+plt.axvline((gauss_mean - gauss_std), linestyle = '--', color = 'black')
+plt.axvline((gauss_mean + gauss_std), linestyle = '--', color = 'black')
+```
+![image](https://github.com/user-attachments/assets/8a5950ca-bec9-43e1-ab8a-78d4f68bd66e)
+
+## 3D Plots:
+* not much editing here, I just ran the code
+* This is good code to have though in case we do 3D plots in the future!!!!
+``` Python
+fig = plt.figure()
+
+# keeping the projection = 3d
+# ctreates the 3d plot
+ax = plt.axes(projection = '3d')
+time = np.linspace(0,10)
+x = np.cos(time)
+y = np.sin(time)
+plt.plot(x,y,time)
+
+plt.title('A bead of water flowing down a spring')
+```
+![image](https://github.com/user-attachments/assets/9ee890f3-5bad-4247-99cd-e81d948a259d)
