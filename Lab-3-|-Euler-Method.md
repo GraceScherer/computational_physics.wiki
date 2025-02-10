@@ -1,12 +1,13 @@
-#Background
--> Taylor Expansions: An summation that represents an approximation of a function by analyzing the functions derivatives
+# Background:
 
 -> Differential Equations: represents the rate of change of a function
 
--> f(x + ^t) = f(x) + df/dt * ^t
-It is another approximation!
+-> Taylor Expansions: An summation that represents an approximation of a function by analyzing the functions derivatives
 
-#Lab
+-> Euler Method: f(x + ^t) = f(x) + df/dt * ^t
+is an approximation function that is based off of the taylor expansion!
+
+# Lab:
 
 -> We knew that the dN/dt = -N(t)/T where T =  half-life of the nuclei and N0 is the initial number of nuclei
 
