@@ -1,5 +1,5 @@
 ## Overview
--> While last week we focused on modeling a 1D projectile motion while assuming an euler approximation for air resistance, this week we worked on 2D projectile motion combined with an euler approximation for air resistance. 
+-> While last week we focused on modeling a 1D projectile motion while assuming an euler approximation for air resistance, this week we worked on 2D projectile motion combined with an euler approximation for air resistance. Specifically we modeled the trajectory of a cannonball launched from a cannon, accounting for the initial velocity as well as the acceleration from gravity and air drag!
 
 ## Background:
 -> The euler method is an approximation for an ordinary differential equation that used sligh iterations in your independent variable to measure slight changes to your dependent variable.
