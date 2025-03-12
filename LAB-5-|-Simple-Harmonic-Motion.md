@@ -168,4 +168,28 @@ for i in np.arange(1, len(t)):
 
 ![image](https://github.com/user-attachments/assets/d286af89-657f-45c9-8a4e-b6ade9f43e98)
 
+-> We finished the lab by creating the position vs. time plots for the euler-cromer solution:
 
+![image](https://github.com/user-attachments/assets/f45d94e2-6648-4da7-9d3e-58d2257d0463)
+
+## Bonus: Dampening
+
+```Python
+def accel_SHO_damp(k, m, x, vx, b):
+  """
+  description:
+  This function calculates the acceleration of a mass on a spring using hooke's law
+  parameters:
+  Spring Constant (k) - float
+  mass (m) - float
+  displacement from equi (x) - float
+  return:
+
+  acceleration of the mass (accel) - float
+
+  """
+  accel = -(k * x) / m - (b * vx)/m
+  return accel
+
+```
+![image](https://github.com/user-attachments/assets/e364fb84-77c2-4ac6-8da8-81bb513cc0ed)
