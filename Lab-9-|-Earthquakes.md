@@ -38,3 +38,10 @@ $f_0 = \frac{10}{N_{stories}}$
 ## Avoiding this in the future
 
  * My recommendation to Mexico City building code workers would be to consider adding more stringent reinforcement requirements for buildings between 6-15 stories because these are the buildings that are the most at risk should another earthquake strike. Specifically, these building codes should require cross bracing for lower floors and stronger internal reinforcements to ensure building stability.
+
+## References:
+ * The seismic data come from [https://www.strongmotioncenter.org/vdc/scripts/event.plx?evt=125](https://www.google.com/url?q=https%3A%2F%2Fwww.strongmotioncenter.org%2Fvdc%2Fscripts%2Fevent.plx%3Fevt%3D125)
+
+ * Symans, M. 2009, Homework 2, Problem 2, CIVL 6490
+
+ * Wikipedia, [https://en.wikipedia.org/wiki/1985_Mexico_City_earthquake](https://www.google.com/url?q=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2F1985_Mexico_City_earthquake)
