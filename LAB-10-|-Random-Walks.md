@@ -134,7 +134,7 @@ plt.legend()
 
 ![image](https://github.com/user-attachments/assets/d4edb19f-b218-4924-bbbf-0f4581ca58d1)
 
-# Brownian Motion:
+## Brownian Motion:
 
  * The brownian model is nearly identical to the 2-D randomwalker, however the particle is now said to be contained in a box, meaning that we needed to include a conditional that looped the program until the particle is back in the box should it try to exit.
 
